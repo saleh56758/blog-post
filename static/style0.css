@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(18, 112, 116);
+    align-items: center;
+}
+.blog_container{
+    background-color: aliceblue;
+    width: 600px;
+    margin-left: 350px;
+    margin-bottom: 50px;
+    padding: 20px 30px 20px 30px;
+    border-radius: 30px;
+}

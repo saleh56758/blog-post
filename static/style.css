@@ -1,0 +1,122 @@
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background: linear-gradient(135deg,#eef2ff,#f8fafc);
+    color:#1f2937;
+}
+
+/* ===== LINKS ===== */
+a{
+    text-decoration:none;
+    color:#4f46e5;
+    font-weight:600;
+    margin:15px;
+    transition:0.3s;
+}
+a:hover{
+    color:#1e40af;
+}
+
+/* ===== HEADINGS ===== */
+.heading{
+    text-align:center;
+    margin-top:30px;
+    font-size:48px;
+    color:#111827;
+}
+
+.heading2{
+    text-align:center;
+    margin-top:10px;
+    color:#4f46e5;
+}
+
+/* ===== NAME PAGE ===== */
+.name{
+    text-align:center;
+    margin-top:80px;
+    font-size:40px;
+    color:#111827;
+}
+
+.gender{
+    text-align:center;
+    margin-top:15px;
+    color:#6366f1;
+}
+
+.age{
+    text-align:center;
+    margin-top:10px;
+    color:#2563eb;
+}
+
+/* ===== IMAGE ===== */
+img{
+    display:block;
+    margin:30px auto;
+    max-width:90%;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ===== TEXT ===== */
+p{
+    max-width:900px;
+    margin:15px auto;
+    line-height:1.7;
+    padding:0 15px;
+    color:#374151;
+}
+
+h4{
+    text-align:center;
+    margin-top:25px;
+    color:#111827;
+}
+
+/* ===== FOOTER (IMPORTANT) ===== */
+.foot{
+    margin-top:auto;
+    background: linear-gradient(135deg,#4f46e5,#6366f1);
+    color:white;
+    text-align:center;
+    padding:18px 10px;
+    font-size:14px;
+    letter-spacing:0.5px;
+    box-shadow:0 -5px 20px rgba(0,0,0,0.08);
+}
+
+/* ===== FOOTER TEXT ===== */
+.foot p{
+    margin:0;
+    color:white;
+}
+
+/* ===== BUTTON (optional fix) ===== */
+button{
+    display:block;
+    margin:20px auto;
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#4f46e5,#2563eb);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(79,70,229,0.3);
+}

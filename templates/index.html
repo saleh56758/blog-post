@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Website</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='letter-b.png') }}">
+
+</head>
+<body>
+  <a href="{{ url_for ("namee" ,name="Hassaan") }}">Name & Age Page</a>
+    
+    <button Go to Name & Age Page >></button>
+    <h1 class="heading">Hello World !</h1>
+    <h2 class="heading2"> {{ 5*4 }}</h2>
+    <h2 class="heading2">Random Number = {{ num }}</h2>
+    <a href="{{ url_for ("blog") }}">Blog Page</a>
+    <img 
+    src="{{url_for('static', filename='letter-b.png')}}" 
+    width="556" 
+    height="275" 
+    alt="Blog Upgrade Example"
+  >
+</figure>
+
+<p>
+  Previously we've built a simple blog with simple CSS styling. It had no fancy 
+  animations and was not mobile responsive. Now that we've learnt all about 
+  Bootstrap and how much time it can save us, we're going to upgrade our blog 
+  with the power of Bootstrap.
+</p>
+
+<p>The best part? We don't even have to write the Bootstrap code.</p>
+
+<h4>Bootstrap Templates</h4>
+
+<p>
+  On the internet, there are hundreds of thousands of free Bootstrap templates. 
+  Beautifully designed websites using Bootstrap that are ready to go. All we 
+  need is to understand how Bootstrap works (Day 58) and then we can simply 
+
+    <footer class="foot">
+        <p> © Copyright  {{current_year}} .      Developed   by   Hassaan Saleh</p>
+    </footer>
+</body>
+</html>
+
+
+  
+
